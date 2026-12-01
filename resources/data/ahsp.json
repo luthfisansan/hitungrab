@@ -1,0 +1,168 @@
+{
+  "_catatan": "Koefisien bahan dan upah per satuan pekerjaan, mengikuti pendekatan AHSP/SNI yang lazim dipakai. Angka ini harus diverifikasi terhadap dokumen AHSP resmi (Kementerian PU) sebelum dipakai di luar keperluan tugas.",
+  "divisi": [
+    { "id": "A", "nama": "Pekerjaan Persiapan" },
+    { "id": "B", "nama": "Pekerjaan Tanah dan Pondasi" },
+    { "id": "C", "nama": "Pekerjaan Beton" },
+    { "id": "D", "nama": "Pekerjaan Dinding" },
+    { "id": "E", "nama": "Pekerjaan Lantai" },
+    { "id": "F", "nama": "Pekerjaan Atap" },
+    { "id": "G", "nama": "Pekerjaan Plafon" },
+    { "id": "H", "nama": "Pekerjaan Pintu dan Jendela" },
+    { "id": "I", "nama": "Pekerjaan Instalasi" },
+    { "id": "J", "nama": "Pekerjaan Pengecatan" }
+  ],
+  "pekerjaan": {
+    "pembersihan": {
+      "nama": "Pembersihan lahan dan perataan", "satuan": "m2",
+      "koef": { "pekerja": 0.1, "mandor": 0.005 }
+    },
+    "bouwplank": {
+      "nama": "Pemasangan bouwplank", "satuan": "m'",
+      "koef": { "bouwplank": 1, "pekerja": 0.1, "tukang_kayu": 0.1, "mandor": 0.005 }
+    },
+    "galian_pondasi": {
+      "nama": "Galian tanah pondasi", "satuan": "m3",
+      "koef": { "pekerja": 0.75, "mandor": 0.025 }
+    },
+    "urug_pasir_pondasi": {
+      "nama": "Urugan pasir bawah pondasi", "satuan": "m3",
+      "koef": { "pasir_urug": 1.2, "pekerja": 0.3, "mandor": 0.01 }
+    },
+    "pasangan_pondasi": {
+      "nama": "Pasangan pondasi batu kali 1pc : 4ps", "satuan": "m3",
+      "koef": {
+        "batu_belah": 1.2, "semen": 163, "pasir_pasang": 0.52,
+        "pekerja": 1.5, "tukang_batu": 0.6, "kepala_tukang": 0.06, "mandor": 0.075
+      }
+    },
+    "urug_pasir_lantai": {
+      "nama": "Urugan pasir bawah lantai t = 10 cm", "satuan": "m3",
+      "koef": { "pasir_urug": 1.2, "pekerja": 0.3, "mandor": 0.01 }
+    },
+    "beton_k225": {
+      "nama": "Beton K-225 (sloof, kolom, ring balok)", "satuan": "m3",
+      "koef": {
+        "semen": 371, "pasir_beton": 698, "split": 1047,
+        "pekerja": 1.65, "tukang_batu": 0.275, "kepala_tukang": 0.028, "mandor": 0.083
+      }
+    },
+    "pembesian": {
+      "nama": "Pembesian dan perakitan tulangan", "satuan": "kg",
+      "koef": {
+        "besi_beton": 1.05, "kawat_beton": 0.015,
+        "pekerja": 0.007, "tukang_besi": 0.007, "kepala_tukang": 0.0007, "mandor": 0.0004
+      }
+    },
+    "bekisting": {
+      "nama": "Bekisting sloof, kolom, ring balok", "satuan": "m2",
+      "koef": {
+        "multipleks": 0.35, "kayu_kaso": 0.055, "paku": 0.4, "min_bekisting": 0.2,
+        "pekerja": 0.52, "tukang_kayu": 0.26, "kepala_tukang": 0.026, "mandor": 0.026
+      }
+    },
+    "dinding_bata": {
+      "nama": "Pasangan dinding bata merah 1/2 bata 1pc : 4ps", "satuan": "m2",
+      "koef": {
+        "bata_merah": 70, "semen": 11.5, "pasir_pasang": 0.043,
+        "pekerja": 0.3, "tukang_batu": 0.1, "kepala_tukang": 0.01, "mandor": 0.015
+      }
+    },
+    "plester": {
+      "nama": "Plesteran 1pc : 4ps tebal 15 mm", "satuan": "m2",
+      "koef": {
+        "semen": 6.24, "pasir_pasang": 0.024,
+        "pekerja": 0.3, "tukang_batu": 0.15, "kepala_tukang": 0.015, "mandor": 0.015
+      }
+    },
+    "acian": {
+      "nama": "Acian dinding", "satuan": "m2",
+      "koef": {
+        "semen": 3.25,
+        "pekerja": 0.2, "tukang_batu": 0.1, "kepala_tukang": 0.01, "mandor": 0.01
+      }
+    },
+    "lantai_keramik_40": {
+      "nama": "Pasang lantai keramik 40x40", "satuan": "m2",
+      "koef": {
+        "keramik_40": 1.05, "semen": 10, "pasir_pasang": 0.045,
+        "pekerja": 0.7, "tukang_batu": 0.35, "kepala_tukang": 0.035, "mandor": 0.035
+      }
+    },
+    "lantai_keramik_60": {
+      "nama": "Pasang lantai keramik 60x60", "satuan": "m2",
+      "koef": {
+        "keramik_60": 1.05, "semen": 10, "pasir_pasang": 0.045,
+        "pekerja": 0.7, "tukang_batu": 0.35, "kepala_tukang": 0.035, "mandor": 0.035
+      }
+    },
+    "rangka_atap": {
+      "nama": "Rangka atap baja ringan (termasuk reng)", "satuan": "m2",
+      "koef": { "baja_ringan": 1, "pekerja": 0.1, "tukang_besi": 0.1, "kepala_tukang": 0.01, "mandor": 0.005 }
+    },
+    "atap_genteng_beton": {
+      "nama": "Penutup atap genteng beton flat", "satuan": "m2",
+      "koef": { "genteng_beton": 10, "pekerja": 0.2, "tukang_kayu": 0.1, "kepala_tukang": 0.01, "mandor": 0.005 }
+    },
+    "atap_genteng_metal": {
+      "nama": "Penutup atap genteng metal pasir", "satuan": "m2",
+      "koef": { "genteng_metal": 1.1, "pekerja": 0.1, "tukang_kayu": 0.1, "kepala_tukang": 0.01, "mandor": 0.005 }
+    },
+    "atap_spandek": {
+      "nama": "Penutup atap spandek zincalume", "satuan": "m2",
+      "koef": { "spandek": 1.1, "pekerja": 0.08, "tukang_kayu": 0.08, "kepala_tukang": 0.008, "mandor": 0.004 }
+    },
+    "plafon_gypsum": {
+      "nama": "Plafon gypsum 9 mm dengan rangka hollow", "satuan": "m2",
+      "koef": {
+        "gypsum": 0.365, "rangka_plafon": 1,
+        "pekerja": 0.15, "tukang_kayu": 0.15, "kepala_tukang": 0.015, "mandor": 0.008
+      }
+    },
+    "pintu": {
+      "nama": "Pasang kusen dan daun pintu panel", "satuan": "unit",
+      "koef": { "paket_pintu": 1, "pekerja": 0.3, "tukang_kayu": 0.5, "kepala_tukang": 0.05, "mandor": 0.025 }
+    },
+    "jendela": {
+      "nama": "Pasang kusen dan daun jendela kaca", "satuan": "unit",
+      "koef": { "paket_jendela": 1, "pekerja": 0.3, "tukang_kayu": 0.5, "kepala_tukang": 0.05, "mandor": 0.025 }
+    },
+    "titik_lampu": {
+      "nama": "Instalasi titik lampu", "satuan": "titik",
+      "koef": { "paket_lampu": 1, "tukang_listrik": 0.25, "pekerja": 0.1, "kepala_tukang": 0.025, "mandor": 0.01 }
+    },
+    "titik_kontak": {
+      "nama": "Instalasi titik stop kontak", "satuan": "titik",
+      "koef": { "paket_kontak": 1, "tukang_listrik": 0.25, "pekerja": 0.1, "kepala_tukang": 0.025, "mandor": 0.01 }
+    },
+    "panel_listrik": {
+      "nama": "Panel MCB dan grounding", "satuan": "ls",
+      "koef": { "paket_panel": 1, "tukang_listrik": 0.5, "pekerja": 0.3, "mandor": 0.02 }
+    },
+    "sanitasi_km": {
+      "nama": "Instalasi air bersih dan sanitasi kamar mandi", "satuan": "paket",
+      "koef": {
+        "paket_km": 1, "tukang_pipa": 2, "pekerja": 2.5, "tukang_batu": 1,
+        "kepala_tukang": 0.3, "mandor": 0.2
+      }
+    },
+    "septic_tank": {
+      "nama": "Septic tank dan resapan", "satuan": "unit",
+      "koef": { "paket_septik": 1, "pekerja": 4, "tukang_batu": 2, "kepala_tukang": 0.2, "mandor": 0.2 }
+    },
+    "cat_dinding": {
+      "nama": "Pengecatan dinding (plamir + cat, 3 lapis)", "satuan": "m2",
+      "koef": {
+        "cat_tembok": 0.26, "plamir": 0.1,
+        "pekerja": 0.02, "tukang_cat": 0.063, "kepala_tukang": 0.006, "mandor": 0.003
+      }
+    },
+    "cat_plafon": {
+      "nama": "Pengecatan plafon (plamir + cat, 3 lapis)", "satuan": "m2",
+      "koef": {
+        "cat_tembok": 0.26, "plamir": 0.1,
+        "pekerja": 0.02, "tukang_cat": 0.063, "kepala_tukang": 0.006, "mandor": 0.003
+      }
+    }
+  }
+}

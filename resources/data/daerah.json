@@ -1,0 +1,15 @@
+{
+  "_catatan": "Faktor kemahalan CONTOH (ilustrasi), relatif terhadap wilayah acuan = 1,00. Ganti dengan angka Indeks Kemahalan Konstruksi (IKK) BPS yang berlaku.",
+  "daerah": [
+    { "id": "bandung",   "nama": "Kota Bandung (acuan)", "faktor": 1.0 },
+    { "id": "jakarta",   "nama": "DKI Jakarta",          "faktor": 1.05 },
+    { "id": "semarang",  "nama": "Kota Semarang",        "faktor": 0.98 },
+    { "id": "yogya",     "nama": "Kota Yogyakarta",      "faktor": 0.97 },
+    { "id": "surabaya",  "nama": "Kota Surabaya",        "faktor": 1.02 },
+    { "id": "medan",     "nama": "Kota Medan",           "faktor": 1.06 },
+    { "id": "makassar",  "nama": "Kota Makassar",        "faktor": 1.1 },
+    { "id": "denpasar",  "nama": "Kota Denpasar",        "faktor": 1.12 },
+    { "id": "pontianak", "nama": "Kota Pontianak",       "faktor": 1.18 },
+    { "id": "jayapura",  "nama": "Kota Jayapura",        "faktor": 1.9 }
+  ]
+}
